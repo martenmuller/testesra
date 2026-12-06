@@ -1,0 +1,16 @@
+{
+  "name": "Max",
+  "version": 1,
+  "items": [
+    {
+      "id": 1,
+      "title": "Eintrag 1",
+      "date": "10.12.2026"
+    },
+    {
+      "id": 2,
+      "title": "Eintrag 2",
+      "date": "01.12.2025"
+    }
+  ]
+}
